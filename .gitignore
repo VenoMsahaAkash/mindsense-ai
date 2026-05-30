@@ -1,0 +1,10 @@
+venv/
+model/
+__pycache__/
+*.pth
+*.zip
+*.dll
+*.lib
+*.db
+memory_data/
+.env
